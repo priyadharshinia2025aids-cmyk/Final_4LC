@@ -97,11 +97,10 @@ export default function Settings() {
                 <button
                   key={t.id}
                   onClick={() => setTheme(t.id as any)}
-                  className={`rounded-xl overflow-hidden text-left transition-all border-2 cursor-pointer ${
-                    mode === t.id
-                      ? 'border-[var(--primary)] ring-2 ring-sky-400/35'
-                      : 'border-[var(--border)] opacity-80 hover:opacity-100'
-                  }`}
+                  className={`rounded-xl overflow-hidden text-left transition-all border-2 cursor-pointer ${mode === t.id
+                    ? 'border-[var(--primary)] ring-2 ring-sky-400/35'
+                    : 'border-[var(--border)] opacity-80 hover:opacity-100'
+                    }`}
                 >
                   <div className="h-20 relative overflow-hidden">
                     <img src={t.img} alt={t.label} className="w-full h-full object-cover" />

@@ -9,7 +9,7 @@ interface Message {
   role: 'user' | 'assistant';
   content: string;
   timestamp: Date;
-}
+};
 
 function generateResponse(question: string, vs: any): string {
   const q = question.toLowerCase();
